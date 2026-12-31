@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07130f">
+  <title>For Pecha 💚</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <canvas id="fireworks"></canvas>
+  <div class="stars"></div>
+  <div class="shooting-stars"></div>
+
+  <!-- Mountain scenery -->
+  <div class="mountains">
+    <div class="mountain mountain-back"></div>
+    <div class="mountain mountain-front"></div>
+  </div>
+
+  <main class="container">
+
+    <!-- SCREEN 1: INTRO -->
+    <section id="intro" class="screen active">
+
+      <div class="owl-container">
+        <div class="owl">🦉</div>
+        <span class="owl-star">✦</span>
+      </div>
+
+      <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+
+      <h1>Hey, <span>Pecha!</span></h1>
+
+      <p class="subtitle">
+        Somewhere in this universe, someone made
+        something just for you.
+      </p>
+
+      <button id="openBtn" class="main-btn">
+        Enter your universe ✨
+      </button>
+
+      <p class="tiny">Warning: Contains excessive affection and nonsense.</p>
+
+    </section>
+
+
+    <!-- SCREEN 2: CELEBRATION -->
+    <section id="celebration" class="screen">
+
+      <div class="floating-flower">🌸</div>
+
+      <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+
+      <h1 class="hero-title">
+        Happy New Year
+        <span>Pecha!</span>
+      </h1>
+
+      <div class="year">2027</div>
+
+      <p class="subtitle">
+        May your year be as beautiful as a sky full of stars.
+      </p>
+
+      <div class="countdown-box">
+        <p id="countdownLabel">Counting down to 2027...</p>
+
+        <div id="countdown" class="countdown">
+          <div>
+            <strong id="days">00</strong>
+            <small>Days</small>
+          </div>
+
+          <div>
+            <strong id="hours">00</strong>
+            <small>Hours</small>
+          </div>
+
+          <div>
+            <strong id="minutes">00</strong>
+            <small>Minutes</small>
+          </div>
+
+          <div>
+            <strong id="seconds">00</strong>
+            <small>Seconds</small>
+          </div>
+        </div>
+      </div>
+
+      <button id="messageBtn" class="main-btn">
+        A little letter for you 💌
+      </button>
+
+    </section>
+
+
+    <!-- SCREEN 3: PERSONAL LETTER -->
+    <section id="letter" class="screen">
+
+      <div class="letter-icon">💌</div>
+
+      <p class="eyebrow">A LITTLE WISH FOR YOU</p>
+
+      <h2>Dear Pecha,</h2>
+
+      <div class="letter-text">
+
+        <p>
+          I hope this new year brings you beautiful moments,
+          endless happiness and countless reasons to smile.
+        </p>
+
+        <p>
+          May you discover beautiful places, explore amazing
+          mountains, enjoy all the flowers you love and
+          have an unlimited supply of chocolate.
+        </p>
+
+        <p>
+          Keep being your chaotic, sleep-deprived,
+          ragebaiting self. Don't lose that.
+        </p>
+
+        <p>
+          Your cockroach reels remain a serious threat
+          to my mental peace. 😂
+        </p>
+
+        <p>
+          I'm genuinely glad I got to know you.
+          I hope 2027 treats you wonderfully.
+        </p>
+
+      </div>
+
+      <p class="signature">
+        — From your favourite topper (apparently)
+      </p>
+
+      <button id="chocolateBtn" class="main-btn">
+        A chocolate gift for you 🍫
+      </button>
+
+      <div id="chocolateMessage" class="hidden-message">
+        <div class="chocolate-icon">🍫</div>
+        <h3>Sweet surprise!</h3>
+        <p>
+          A lifetime supply of chocolate fudge.
+          Unfortunately, the delivery department is imaginary.
+          But the wish is real. 💚
+        </p>
+      </div>
+
+      <button id="funBtn" class="secondary-btn">
+        Continue to the scientific experiment 🧪
+      </button>
+
+    </section>
+
+
+    <!-- SCREEN 4: PANCHALI REPORT -->
+    <section id="fun" class="screen">
+
+      <p class="eyebrow">TOTALLY LEGITIMATE RESEARCH</p>
+
+      <h2>The Panchali Report</h2>
+
+      <p class="subtitle">
+        After extensive research, we have discovered the following:
+      </p>
+
+      <div class="report">
+
+        <p>🦉 Nickname: Pecha</p>
+        <p>🌙 Sleep schedule: Professionally nocturnal</p>
+        <p>🎯 Special skill: Professional ragebaiter</p>
+        <p>🍫 Weakness: Chocolate fudge</p>
+        <p>🦎 Greatest enemy: Tiktiki</p>
+        <p>🪳 Favourite weapon: My cockroach phobia</p>
+        <p>🏆 Favourite hobby: Calling me topper</p>
+
+      </div>
+
+      <p class="subtitle">
+        Final scientific conclusion:
+        <span class="green">
+          One of a kind. Slightly dangerous.
+        </span>
+      </p>
+
+      <button id="rageBtn" class="main-btn">
+        Test your ragebaiting skills 😈
+      </button>
+
+      <p id="rageMessage" class="rage-message"></p>
+
+      <button id="secretBtn" class="secondary-btn">
+        Unlock your final surprise 🎁
+      </button>
+
+    </section>
+
+
+    <!-- SCREEN 5: FINAL -->
+    <section id="final" class="screen">
+
+      <div class="final-heart">💚</div>
+
+      <p class="eyebrow">ONE LAST THING</p>
+
+      <h1>Stay wonderful, Pecha.</h1>
+
+      <p class="subtitle">
+        Here's to more laughter, random conversations,
+        silly arguments and unforgettable memories.
+      </p>
+
+      <h2 class="final-year">See you in 2027 ✨</h2>
+
+      <p class="signature">
+        You deserve a beautiful year.
+      </p>
+
+      <button id="replayBtn" class="main-btn">
+        Experience it again ↻
+      </button>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
